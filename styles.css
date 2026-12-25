@@ -2876,11 +2876,11 @@ button {
    Site palette · centered cover · ember accents
    ============================================================ */
 
-body.home {
+:is(body.home, body.author-home) {
   padding-top: clamp(16px, 1.6vw, 24px);
 }
 
-body.home .site-header {
+:is(body.home, body.author-home) .site-header {
   position: absolute;
   top: clamp(16px, 1.6vw, 24px);
   right: 0;
@@ -2891,14 +2891,14 @@ body.home .site-header {
   backdrop-filter: none;
 }
 
-body.home .hero--zodiac {
+:is(body.home, body.author-home) .hero--zodiac {
   position: relative;
   z-index: 1;
   padding: 0 clamp(12px, 2vw, 30px) clamp(24px, 3.4vw, 48px);
   background: transparent;
 }
 
-body.home .hx-stage {
+:is(body.home, body.author-home) .hx-stage {
   position: relative;
   isolation: isolate;
   width: 100%;
@@ -2919,7 +2919,7 @@ body.home .hx-stage {
 }
 
 /* the cover itself, blown up and dimmed, becomes the stage atmosphere */
-body.home .hx-stage::before {
+:is(body.home, body.author-home) .hx-stage::before {
   content: "";
   position: absolute;
   inset: -14%;
@@ -2931,7 +2931,7 @@ body.home .hx-stage::before {
   pointer-events: none;
 }
 
-body.home .hx-stage::after {
+:is(body.home, body.author-home) .hx-stage::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -2956,7 +2956,7 @@ body.home .hx-stage::after {
   }
 }
 
-body.home .hx-eyebrow {
+:is(body.home, body.author-home) .hx-eyebrow {
   position: absolute;
   top: clamp(82px, 8vw, 96px);
   left: clamp(24px, 3.2vw, 44px);
@@ -2971,7 +2971,7 @@ body.home .hx-eyebrow {
   text-transform: uppercase;
 }
 
-body.home .hx-eyebrow::before {
+:is(body.home, body.author-home) .hx-eyebrow::before {
   content: "";
   display: inline-block;
   width: 5px;
@@ -2983,24 +2983,24 @@ body.home .hx-eyebrow::before {
   vertical-align: 1px;
 }
 
-body.home .hx-dots {
+:is(body.home, body.author-home) .hx-dots {
   display: none;
 }
 
-body.home .hx-dots span {
+:is(body.home, body.author-home) .hx-dots span {
   width: 5px;
   height: 5px;
   border: 1px solid rgba(230, 237, 245, 0.36);
   border-radius: 50%;
 }
 
-body.home .hx-dots .is-on {
+:is(body.home, body.author-home) .hx-dots .is-on {
   border-color: var(--accent);
   background: var(--accent);
   box-shadow: 0 0 10px rgba(255, 122, 61, 0.8);
 }
 
-body.home .hx-word {
+:is(body.home, body.author-home) .hx-word {
   position: absolute;
   top: clamp(54px, 8vw, 108px);
   left: 50%;
@@ -3021,7 +3021,7 @@ body.home .hx-word {
   user-select: none;
 }
 
-body.home .hx-rail {
+:is(body.home, body.author-home) .hx-rail {
   position: absolute;
   top: 45%;
   left: clamp(20px, 3vw, 42px);
@@ -3036,13 +3036,13 @@ body.home .hx-rail {
   letter-spacing: 0.14em;
 }
 
-body.home .hx-rail-row {
+:is(body.home, body.author-home) .hx-rail-row {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-body.home .hx-rail-row b {
+:is(body.home, body.author-home) .hx-rail-row b {
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -3050,18 +3050,18 @@ body.home .hx-rail-row b {
   box-shadow: 0 0 12px rgba(255, 122, 61, 0.85);
 }
 
-body.home .hx-rail-row span {
+:is(body.home, body.author-home) .hx-rail-row span {
   line-height: 1;
 }
 
-body.home .hx-rail i {
+:is(body.home, body.author-home) .hx-rail i {
   width: 3px;
   height: 3px;
   border: 1px solid rgba(230, 237, 245, 0.32);
   border-radius: 50%;
 }
 
-body.home .hx-ticks {
+:is(body.home, body.author-home) .hx-ticks {
   position: absolute;
   top: 29%;
   right: clamp(24px, 3.2vw, 44px);
@@ -3073,7 +3073,7 @@ body.home .hx-ticks {
 }
 
 /* centered cover — the release artwork, floating in the stage */
-body.home .hx-cover {
+:is(body.home, body.author-home) .hx-cover {
   position: absolute;
   top: 50%;
   left: 49.5%;
@@ -3083,7 +3083,7 @@ body.home .hx-cover {
   animation: hx-cover-in 0.9s 0.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
-body.home .hx-cover-glow {
+:is(body.home, body.author-home) .hx-cover-glow {
   position: absolute;
   inset: -18% -24%;
   z-index: -1;
@@ -3095,7 +3095,7 @@ body.home .hx-cover-glow {
   pointer-events: none;
 }
 
-body.home .hx-cover-frame {
+:is(body.home, body.author-home) .hx-cover-frame {
   position: relative;
   margin: 0;
   padding: 7px;
@@ -3108,7 +3108,7 @@ body.home .hx-cover-frame {
     0 0 60px rgba(255, 122, 61, 0.12);
 }
 
-body.home .hx-cover-frame::after {
+:is(body.home, body.author-home) .hx-cover-frame::after {
   content: "";
   position: absolute;
   inset: 7px;
@@ -3118,7 +3118,7 @@ body.home .hx-cover-frame::after {
   pointer-events: none;
 }
 
-body.home .hx-cover-frame img {
+:is(body.home, body.author-home) .hx-cover-frame img {
   display: block;
   width: 100%;
   height: auto;
@@ -3138,7 +3138,7 @@ body.home .hx-cover-frame img {
 }
 
 /* lower-left introduction */
-body.home .hx-copy {
+:is(body.home, body.author-home) .hx-copy {
   position: absolute;
   left: clamp(28px, 6.2vw, 88px);
   bottom: clamp(38px, 5.6vw, 72px);
@@ -3146,7 +3146,7 @@ body.home .hx-copy {
   width: min(430px, 38vw);
 }
 
-body.home .hx-name {
+:is(body.home, body.author-home) .hx-name {
   margin: 0 0 14px;
   color: rgba(230, 237, 245, 0.62);
   font-family: var(--font-body);
@@ -3157,7 +3157,7 @@ body.home .hx-name {
   text-transform: uppercase;
 }
 
-body.home .hx-headline {
+:is(body.home, body.author-home) .hx-headline {
   margin: 0;
   color: var(--text);
   font-family: var(--font-heading);
@@ -3168,16 +3168,16 @@ body.home .hx-headline {
   text-transform: uppercase;
 }
 
-body.home .hx-headline-line {
+:is(body.home, body.author-home) .hx-headline-line {
   display: block;
 }
 
-body.home .hx-headline em {
+:is(body.home, body.author-home) .hx-headline em {
   color: var(--accent);
   font-style: normal;
 }
 
-body.home .hx-blurb {
+:is(body.home, body.author-home) .hx-blurb {
   max-width: 370px;
   margin: 20px 0 0;
   color: rgba(230, 237, 245, 0.7);
@@ -3185,14 +3185,14 @@ body.home .hx-blurb {
   line-height: 1.65;
 }
 
-body.home .hx-actions {
+:is(body.home, body.author-home) .hx-actions {
   display: flex;
   align-items: center;
   gap: 20px;
   margin-top: 28px;
 }
 
-body.home .hx-watch {
+:is(body.home, body.author-home) .hx-watch {
   display: inline-flex;
   align-items: center;
   gap: 18px;
@@ -3209,13 +3209,13 @@ body.home .hx-watch {
   transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
-body.home .hx-watch:hover {
+:is(body.home, body.author-home) .hx-watch:hover {
   background: var(--accent);
   color: var(--bg);
   transform: translateY(-1px);
 }
 
-body.home .hx-watch-orb {
+:is(body.home, body.author-home) .hx-watch-orb {
   display: grid;
   width: 36px;
   height: 36px;
@@ -3226,13 +3226,13 @@ body.home .hx-watch-orb {
   transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
-body.home .hx-watch:hover .hx-watch-orb {
+:is(body.home, body.author-home) .hx-watch:hover .hx-watch-orb {
   background: var(--bg);
   color: var(--accent);
   transform: rotate(45deg);
 }
 
-body.home .hx-art-link {
+:is(body.home, body.author-home) .hx-art-link {
   color: rgba(230, 237, 245, 0.68);
   font-family: var(--font-body);
   font-size: 11px;
@@ -3245,13 +3245,13 @@ body.home .hx-art-link {
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-body.home .hx-art-link:hover {
+:is(body.home, body.author-home) .hx-art-link:hover {
   color: var(--accent);
   border-color: var(--accent);
 }
 
 /* release card, right */
-body.home .hx-card {
+:is(body.home, body.author-home) .hx-card {
   position: absolute;
   top: auto;
   bottom: clamp(172px, 19.5%, 196px);
@@ -3267,7 +3267,7 @@ body.home .hx-card {
   backdrop-filter: blur(16px);
 }
 
-body.home .hx-card-eyebrow {
+:is(body.home, body.author-home) .hx-card-eyebrow {
   margin: 0 0 10px;
   color: var(--accent);
   font-family: var(--font-body);
@@ -3278,7 +3278,7 @@ body.home .hx-card-eyebrow {
   text-transform: uppercase;
 }
 
-body.home .hx-card-title {
+:is(body.home, body.author-home) .hx-card-title {
   margin: 0 0 12px;
   color: var(--text);
   font-family: var(--font-heading);
@@ -3289,19 +3289,19 @@ body.home .hx-card-title {
   text-transform: uppercase;
 }
 
-body.home .hx-card-copy {
+:is(body.home, body.author-home) .hx-card-copy {
   margin: 0;
   color: rgba(230, 237, 245, 0.68);
   font-size: 12.5px;
   line-height: 1.6;
 }
 
-body.home .hx-card-copy strong {
+:is(body.home, body.author-home) .hx-card-copy strong {
   color: var(--text);
   font-weight: 500;
 }
 
-body.home .hx-card-btn {
+:is(body.home, body.author-home) .hx-card-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -3319,14 +3319,14 @@ body.home .hx-card-btn {
   transition: background 0.22s ease, border-color 0.22s ease, color 0.22s ease;
 }
 
-body.home .hx-card-btn:hover {
+:is(body.home, body.author-home) .hx-card-btn:hover {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--bg);
 }
 
 /* stats slab, bottom right — dark glass instead of paper */
-body.home .hx-stats {
+:is(body.home, body.author-home) .hx-stats {
   position: absolute;
   right: 0;
   bottom: 0;
@@ -3344,14 +3344,14 @@ body.home .hx-stats {
   clip-path: polygon(clamp(46px, 5vw, 76px) 0, 100% 0, 100% 100%, 0 100%);
 }
 
-body.home .hx-stat {
+:is(body.home, body.author-home) .hx-stat {
   display: flex;
   flex-direction: column;
   gap: 5px;
   padding-left: clamp(0px, 1vw, 16px);
 }
 
-body.home .hx-stat strong {
+:is(body.home, body.author-home) .hx-stat strong {
   color: var(--text);
   font-family: var(--font-heading);
   font-size: clamp(28px, 2.6vw, 38px);
@@ -3360,12 +3360,12 @@ body.home .hx-stat strong {
   letter-spacing: -0.01em;
 }
 
-body.home .hx-stat em {
+:is(body.home, body.author-home) .hx-stat em {
   color: var(--accent);
   font-style: normal;
 }
 
-body.home .hx-stat span {
+:is(body.home, body.author-home) .hx-stat span {
   color: rgba(230, 237, 245, 0.56);
   font-family: var(--font-body);
   font-size: 10px;
@@ -3375,39 +3375,39 @@ body.home .hx-stat span {
 }
 
 @media (min-width: 901px) and (max-height: 960px) {
-  body.home .hx-cover {
+  :is(body.home, body.author-home) .hx-cover {
     top: 47%;
     width: clamp(220px, 31vh, 320px);
   }
 }
 
 @media (max-width: 1180px) {
-  body.home .hx-cover {
+  :is(body.home, body.author-home) .hx-cover {
     left: 47.5%;
     width: clamp(214px, 24vw, 290px);
   }
 
-  body.home .hx-card {
+  :is(body.home, body.author-home) .hx-card {
     bottom: 172px;
     width: 292px;
   }
 
-  body.home .hx-copy {
+  :is(body.home, body.author-home) .hx-copy {
     left: 42px;
     width: 360px;
   }
 
-  body.home .hx-word {
+  :is(body.home, body.author-home) .hx-word {
     font-size: clamp(96px, 21vw, 250px);
   }
 }
 
 @media (max-width: 900px) {
-  body.home .hero--zodiac {
+  :is(body.home, body.author-home) .hero--zodiac {
     padding: 0 10px 34px;
   }
 
-  body.home .hx-stage {
+  :is(body.home, body.author-home) .hx-stage {
     display: flex;
     flex-direction: column;
     min-height: 0;
@@ -3415,18 +3415,18 @@ body.home .hx-stat span {
     border-radius: 22px;
   }
 
-  body.home .hx-eyebrow {
+  :is(body.home, body.author-home) .hx-eyebrow {
     top: 78px;
     left: 22px;
     font-size: 10px;
   }
 
-  body.home .hx-dots {
+  :is(body.home, body.author-home) .hx-dots {
     top: 22px;
     right: 22px;
   }
 
-  body.home .hx-word {
+  :is(body.home, body.author-home) .hx-word {
     position: relative;
     top: auto;
     left: auto;
@@ -3440,12 +3440,12 @@ body.home .hx-stat span {
     line-height: 0.78;
   }
 
-  body.home .hx-rail,
-  body.home .hx-ticks {
+  :is(body.home, body.author-home) .hx-rail,
+  :is(body.home, body.author-home) .hx-ticks {
     display: none;
   }
 
-  body.home .hx-cover {
+  :is(body.home, body.author-home) .hx-cover {
     position: relative;
     top: auto;
     left: auto;
@@ -3456,11 +3456,11 @@ body.home .hx-stat span {
     animation: none;
   }
 
-  body.home .hx-cover-glow {
+  :is(body.home, body.author-home) .hx-cover-glow {
     inset: -14%;
   }
 
-  body.home .hx-copy {
+  :is(body.home, body.author-home) .hx-copy {
     position: relative;
     left: auto;
     bottom: auto;
@@ -3469,24 +3469,24 @@ body.home .hx-stat span {
     margin: 30px 22px 0;
   }
 
-  body.home .hx-name {
+  :is(body.home, body.author-home) .hx-name {
     margin-bottom: 12px;
   }
 
-  body.home .hx-headline {
+  :is(body.home, body.author-home) .hx-headline {
     font-size: clamp(34px, 9.4vw, 52px);
   }
 
-  body.home .hx-blurb {
+  :is(body.home, body.author-home) .hx-blurb {
     margin-top: 16px;
     font-size: 14px;
   }
 
-  body.home .hx-actions {
+  :is(body.home, body.author-home) .hx-actions {
     margin-top: 24px;
   }
 
-  body.home .hx-card {
+  :is(body.home, body.author-home) .hx-card {
     position: relative;
     top: auto;
     right: auto;
@@ -3496,7 +3496,7 @@ body.home .hx-stat span {
     margin: 26px 22px 0;
   }
 
-  body.home .hx-stats {
+  :is(body.home, body.author-home) .hx-stats {
     position: relative;
     right: auto;
     bottom: auto;
@@ -3510,56 +3510,56 @@ body.home .hx-stat span {
     border-radius: 0;
   }
 
-  body.home .hx-stat {
+  :is(body.home, body.author-home) .hx-stat {
     padding-left: 0;
   }
 }
 
 @media (max-width: 420px) {
-  body.home .hx-word {
+  :is(body.home, body.author-home) .hx-word {
     margin-top: 96px;
     font-size: 17.5vw;
   }
 
-  body.home .hx-cover {
+  :is(body.home, body.author-home) .hx-cover {
     width: 62vw;
   }
 
-  body.home .hx-copy,
-  body.home .hx-card {
+  :is(body.home, body.author-home) .hx-copy,
+  :is(body.home, body.author-home) .hx-card {
     margin-right: 18px;
     margin-left: 18px;
   }
 
-  body.home .hx-headline {
+  :is(body.home, body.author-home) .hx-headline {
     font-size: 32px;
   }
 
-  body.home .hx-watch {
+  :is(body.home, body.author-home) .hx-watch {
     gap: 12px;
     padding-left: 18px;
     font-size: 12px;
   }
 
-  body.home .hx-actions {
+  :is(body.home, body.author-home) .hx-actions {
     gap: 16px;
   }
 
-  body.home .hx-stats {
+  :is(body.home, body.author-home) .hx-stats {
     padding: 22px 18px 28px;
   }
 
-  body.home .hx-stat strong {
+  :is(body.home, body.author-home) .hx-stat strong {
     font-size: 27px;
   }
 
-  body.home .hx-stat span {
+  :is(body.home, body.author-home) .hx-stat span {
     font-size: 9px;
   }
 }
 
-body.home .hx-stage,
-body.home .hx-cover {
+:is(body.home, body.author-home) .hx-stage,
+:is(body.home, body.author-home) .hx-cover {
   will-change: transform;
 }
 
@@ -3619,85 +3619,6 @@ body.home .hx-cover {
 }
 
 /* ---------------- author home ---------------- */
-.author-hero {
-  padding: clamp(46px, 7vw, 96px) 0 clamp(34px, 5vw, 66px);
-}
-.author-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-  gap: clamp(30px, 5vw, 70px);
-  align-items: center;
-}
-.author-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 18px;
-  color: var(--accent);
-  font-size: 12px;
-  letter-spacing: 0.22em;
-  line-height: 1.2;
-  text-transform: uppercase;
-}
-.author-eyebrow::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 14px rgba(255, 122, 61, 0.9);
-}
-.author-hero h1 {
-  font-size: clamp(3.4rem, 8vw, 7.2rem);
-  margin: 0 0 0.1em;
-}
-.author-role {
-  font-family: var(--font-heading);
-  font-weight: 600;
-  font-size: clamp(1.4rem, 2.4vw, 2.2rem);
-  line-height: 1.05;
-  color: var(--sulfur);
-  margin: 0 0 0.55em;
-}
-.author-intro {
-  max-width: 52ch;
-  margin: 0;
-  font-size: clamp(1.1rem, 1.55vw, 1.28rem);
-  line-height: 1.58;
-}
-.author-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 26px;
-}
-.author-facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: clamp(18px, 3.4vw, 44px);
-  margin: 34px 0 0;
-  padding: 22px 0 0;
-  border-top: 1px solid var(--line);
-  list-style: none;
-}
-.author-facts li {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-.author-facts strong {
-  font-family: var(--font-heading);
-  font-weight: 600;
-  font-size: clamp(1.9rem, 3.2vw, 2.8rem);
-  line-height: 0.9;
-  color: var(--text);
-}
-.author-facts span {
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
 .author-portrait {
   margin: 0;
   padding: 10px;
@@ -4401,7 +4322,6 @@ body.home .hx-cover {
 
 /* ---------------- responsive additions ---------------- */
 @media (max-width: 980px) {
-  .author-hero-grid,
   .home-bio-grid,
   .project-hero-grid,
   .project-body-grid,
@@ -4448,9 +4368,6 @@ body.home .hx-cover {
   .art-placeholder-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .author-facts {
-    gap: 18px 26px;
-  }
 }
 
 @media (max-width: 560px) {
@@ -4477,8 +4394,101 @@ body.home .hx-cover {
   .artist-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .author-actions .btn,
   .project-actions .btn {
     flex: 1 1 auto;
+  }
+}
+
+/* ============================================================
+   Author home hero — same stage as the Embers hero, author content.
+   The hx-* rules above also apply to body.author-home; these only
+   adapt the shared stage for the landscape author portrait and the
+   four quick facts.
+   ============================================================ */
+
+body.author-home .hx-cover.hx-cover--author {
+  top: 47%;
+  left: 57.5%;
+  width: clamp(320px, 33vw, 500px);
+  margin: 0;
+}
+
+body.author-home .hx-cover-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(230, 237, 245, 0.16);
+  color: rgba(230, 237, 245, 0.62);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+body.author-home .hx-word {
+  font-size: clamp(56px, 15.6vw, 232px);
+}
+
+body.author-home .hx-stats {
+  grid-template-columns: repeat(4, auto);
+  justify-content: space-between;
+  gap: clamp(10px, 1.6vw, 24px);
+  width: clamp(480px, 52%, 720px);
+  margin: 0;
+  list-style: none;
+}
+
+@media (min-width: 901px) {
+  body.author-home .hx-copy {
+    width: min(470px, 38vw);
+  }
+
+  body.author-home .hx-headline {
+    font-size: clamp(32px, 2.7vw, 39px);
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1120px) {
+  body.author-home .hx-cover.hx-cover--author {
+    top: 43%;
+    left: 61%;
+    width: clamp(280px, 27vw, 330px);
+  }
+
+  body.author-home .hx-copy {
+    left: 34px;
+    width: 330px;
+  }
+
+  body.author-home .hx-headline {
+    font-size: 32px;
+  }
+
+  body.author-home .hx-actions {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 900px) {
+  body.author-home .hx-cover.hx-cover--author {
+    top: auto;
+    left: auto;
+    width: min(84vw, 460px);
+    margin: 8px auto 0;
+  }
+
+  body.author-home .hx-word {
+    font-size: clamp(54px, 15.6vw, 146px);
+  }
+
+  body.author-home .hx-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: initial;
+    gap: 20px 18px;
+    width: 100%;
   }
 }
